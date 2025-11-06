@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Data files (these can be large - add if needed)
+*.csv
+*.pkl
+*.dat
+*.h5
+*.hdf5
+
+# Results and outputs
+results/
+*.log
+*.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# PDF files (usually large)
+*.pdf
+
+# Temporary files
+*.tmp
+*.bak
+
