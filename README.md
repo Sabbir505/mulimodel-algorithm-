@@ -63,19 +63,5 @@ See `requirements.txt` for full list of dependencies.
 └── README.md                  # This file
 ```
 
-## Citation
 
-If you use this code, please cite:
-
-```
-[Your paper citation will be added here]
-```
-
-## License
-
-[Add your license here]
-
-## Contact
-
-[Add your contact information]
 
